@@ -848,9 +848,9 @@
 <polygon points="657.78,237.99 669.06,242.09 657.78,246.20 646.51,242.09" fill="#0e4429"/>
 <polygon points="646.51,253.09 646.51,242.09 657.78,246.20 657.78,257.20" fill="#0c3b24"/>
 <polygon points="657.78,257.20 657.78,246.20 669.06,242.09 669.06,253.09" fill="#0a321e"/>
-<polygon points="684.10,237.99 695.37,242.09 684.10,246.20 672.82,242.09" fill="#0e4429"/>
-<polygon points="672.82,253.09 672.82,242.09 684.10,246.20 684.10,257.20" fill="#0c3b24"/>
-<polygon points="684.10,257.20 684.10,246.20 695.37,242.09 695.37,253.09" fill="#0a321e"/>
+<polygon points="684.10,235.99 695.37,240.09 684.10,244.20 672.82,240.09" fill="#0e4429"/>
+<polygon points="672.82,253.09 672.82,240.09 684.10,244.20 684.10,257.20" fill="#0c3b24"/>
+<polygon points="684.10,257.20 684.10,244.20 695.37,240.09 695.37,253.09" fill="#0a321e"/>
 <polygon points="539.38,253.78 550.66,257.88 539.38,261.99 528.11,257.88" fill="#161b22"/>
 <polygon points="565.69,253.78 576.97,257.88 565.69,261.99 554.42,257.88" fill="#161b22"/>
 <polygon points="592.01,235.78 603.28,239.88 592.01,243.99 580.73,239.88" fill="#0e4429"/>
@@ -862,6 +862,9 @@
 <polygon points="644.63,242.78 655.91,246.88 644.63,250.99 633.35,246.88" fill="#0e4429"/>
 <polygon points="633.35,257.88 633.35,246.88 644.63,250.99 644.63,261.99" fill="#0c3b24"/>
 <polygon points="644.63,261.99 644.63,250.99 655.91,246.88 655.91,257.88" fill="#0a321e"/>
+<polygon points="670.94,237.78 682.22,241.88 670.94,245.99 659.66,241.88" fill="#0e4429"/>
+<polygon points="659.66,257.88 659.66,241.88 670.94,245.99 670.94,261.99" fill="#0c3b24"/>
+<polygon points="670.94,261.99 670.94,245.99 682.22,241.88 682.22,257.88" fill="#0a321e"/>
 <polygon points="552.54,242.57 563.82,246.67 552.54,250.78 541.26,246.67" fill="#0e4429"/>
 <polygon points="541.26,262.67 541.26,246.67 552.54,250.78 552.54,266.78" fill="#0c3b24"/>
 <polygon points="552.54,266.78 552.54,250.78 563.82,246.67 563.82,262.67" fill="#0a321e"/>
@@ -890,11 +893,11 @@
 <polygon points="592.01,254.93 603.28,259.04 592.01,263.14 580.73,259.04" fill="#0e4429"/>
 <polygon points="580.73,277.04 580.73,259.04 592.01,263.14 592.01,281.14" fill="#0c3b24"/>
 <polygon points="592.01,281.14 592.01,263.14 603.28,259.04 603.28,277.04" fill="#0a321e"/>
-<text x="697.25" y="14.00" text-anchor="end" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="34" font-weight="700" fill="#39d353">6,356</text>
+<text x="697.25" y="14.00" text-anchor="end" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="34" font-weight="700" fill="#39d353">6,341</text>
 <text x="697.25" y="26.00" text-anchor="end" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="10" fill="#7d8590" letter-spacing="0.8">TOTAL CONTRIBUTIONS</text>
-<rect x="-92.09" y="194.13" width="12" height="45.17" rx="1" fill="#006d32"/>
+<rect x="-92.09" y="194.08" width="12" height="45.22" rx="1" fill="#006d32"/>
 <text x="-86.09" y="257.30" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#7d8590">S</text>
-<rect x="-76.09" y="188.82" width="12" height="50.48" rx="1" fill="#006d32"/>
+<rect x="-76.09" y="188.46" width="12" height="50.84" rx="1" fill="#006d32"/>
 <text x="-70.09" y="257.30" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#7d8590">M</text>
 <rect x="-60.09" y="190.25" width="12" height="49.05" rx="1" fill="#006d32"/>
 <text x="-54.09" y="257.30" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#7d8590">T</text>
